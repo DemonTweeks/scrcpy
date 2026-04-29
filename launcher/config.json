@@ -1,0 +1,12 @@
+{
+  "deviceName": "Samsung Note 8",
+  "maxSize": 1280,
+  "videoBitRate": "8M",
+  "stayAwake": true,
+  "turnScreenOff": true,
+  "windowTitle": "Samsung Note 8 Control",
+  "recordEnabled": false,
+  "recordPath": "recordings/note8-control.mp4",
+  "wirelessModeEnabled": false,
+  "wirelessIp": ""
+}
